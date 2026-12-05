@@ -1,18 +1,18 @@
 {
-    "version": "25.0.5.0.3-b700.17",
+    "version": "25.0.5.1-b635.102",
     "homepage": "https://github.com/JetBrains/JetBrainsRuntime",
     "description": "A fork of OpenJDK that supports enhanced class redefinition (DCEVM), features optional JCEF, a framework for embedding Chromium-based browsers, includes a number of improvements in font rendering, keyboards support, windowing/focus subsystems, HiDPI, accessibility, and performance, provides better desktop integration and bugfixes not yet present in OpenJDK.",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.0.3-windows-x64-b700.17.tar.gz",
-            "hash": "sha512:785a640029fd0de5b3467af2ea9911e7fc779bd3c04d503f93f98f162781c1ecfacaf74c166343381f155fa068e49445222816e38d91afa4f8c7995c4e7c78a6",
-            "extract_dir": "jbrsdk-25.0.5.0.3-windows-x64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.1-windows-x64-b635.102.tar.gz",
+            "hash": "sha512:58c01eb51a68f5fb9722818a9b75692f4587585b8ef3081f9c34bf90c3220d7dc59a5d3be8c8ab470aeee415287f4684953b2722b75ac1c8b43623985956e4a8",
+            "extract_dir": "jbrsdk-25.0.5.1-windows-x64-b635.102"
         },
         "arm64": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.0.3-windows-aarch64-b700.17.tar.gz",
-            "hash": "sha512:2e97dd721bdd178fa888b280bd3cdcc4fbdd9d13e7053cd876a4b5c9c2140f5672b802d2e80e7bbc59c47d2ebadc007b046f83f508d6ce9bf7f22ada27fb8231",
-            "extract_dir": "jbrsdk-25.0.5.0.3-windows-aarch64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.1-windows-aarch64-b635.102.tar.gz",
+            "hash": "sha512:9a9255e5273c8fceac32af6786199397c437555440082941a89911dfd358845c2ad41d4846c67acb29b74fc66921ff405caaf7086c2af47e65811d766e1e4ef2",
+            "extract_dir": "jbrsdk-25.0.5.1-windows-aarch64-b635.102"
         }
     },
     "env_set": {

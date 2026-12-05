@@ -1,18 +1,18 @@
 {
-    "version": "25.0.5.0.3-b700.17",
+    "version": "25.0.5.1-b635.102",
     "homepage": "https://github.com/JetBrains/JetBrainsRuntime",
     "description": "A fork of OpenJDK that supports enhanced class redefinition (DCEVM), features optional JCEF, a framework for embedding Chromium-based browsers, includes a number of improvements in font rendering, keyboards support, windowing/focus subsystems, HiDPI, accessibility, and performance, provides better desktop integration and bugfixes not yet present in OpenJDK.",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.0.3-windows-x64-b700.17.tar.gz",
-            "hash": "sha512:7ea393f0e161200f55cddac5cb35ce500f481111a391095a9d9c10fb0032579ce5a0b88b4d9e600a9579e981645b6e67ae17419aedd8c7997ef8297de6c6e453",
-            "extract_dir": "jbr-25.0.5.0.3-windows-x64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-windows-x64-b635.102.tar.gz",
+            "hash": "sha512:c0d0448aa64bf0e4b3341460ae0bc58c7c54c5962dc9e4f8733cbe0044f03904b5a9b7a92adc9142381d60e848f3ef544f18e934ed656e46c6529ba3b28d447a",
+            "extract_dir": "jbr-25.0.5.1-windows-x64-b635.102"
         },
         "arm64": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.0.3-windows-aarch64-b700.17.tar.gz",
-            "hash": "sha512:c897349325688195c99360f6189a725b4067618bf6d91d606e01ac609fd1541155fb4f7a25b6d04b6c92524e872fe3d5a121876b785f8f7b9ecdb45811ee5010",
-            "extract_dir": "jbr-25.0.5.0.3-windows-aarch64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-windows-aarch64-b635.102.tar.gz",
+            "hash": "sha512:4b839396c23ebbeecd7d292f5af2f5212775d1905bfdfde9f6f35e90b28ad5e820f4ab02975ce8ed7877e4c2ef056e5b3af69d9b18f164ef5dc22ffdf28ac158",
+            "extract_dir": "jbr-25.0.5.1-windows-aarch64-b635.102"
         }
     },
     "env_set": {
