@@ -1,18 +1,18 @@
 {
-    "version": "25.0.5.0.3-b700.17",
+    "version": "25.0.5.1-b635.102",
     "homepage": "https://github.com/JetBrains/JetBrainsRuntime",
     "description": "A fork of OpenJDK that supports enhanced class redefinition (DCEVM), features optional JCEF, a framework for embedding Chromium-based browsers, includes a number of improvements in font rendering, keyboards support, windowing/focus subsystems, HiDPI, accessibility, and performance, provides better desktop integration and bugfixes not yet present in OpenJDK.",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.0.3-windows-x64-b700.17.tar.gz",
-            "hash": "sha512:3b0b880c19f1e50de1d7de8ab2548d5a123fe0333a38f142421a9edca10376311b7201dd03d5e18485973880cde58c5e0feed27f8754a7c3fb8ae2fa297513e3",
-            "extract_dir": "jbr_jcef-25.0.5.0.3-windows-x64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-windows-x64-b635.102.tar.gz",
+            "hash": "sha512:3df9096698c8335cfdde1fcaff588eec32c10012901cd44e90de1e11f17a9c601e4c361594afe7926aca12185d53ca1884411e148904225d3b17467f6beb4b36",
+            "extract_dir": "jbr_jcef-25.0.5.1-windows-x64-b635.102"
         },
         "arm64": {
-            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.0.3-windows-aarch64-b700.17.tar.gz",
-            "hash": "sha512:8bc7478828a8852e4f065d21ebd548a2a55ceb5408856a7312533d2295c91eb41d74fd137f5dc94d44730750ea74a5559fac5a555463148170bbeff662f38a3c",
-            "extract_dir": "jbr_jcef-25.0.5.0.3-windows-aarch64-b700.17"
+            "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-windows-aarch64-b635.102.tar.gz",
+            "hash": "sha512:1dbce47b42cca2c344dbd8ad8f216a49e576054f9127e38c35f70a583eef89b4dad43f676864d3dc3b634010306654b668095b95a64d208ad80eed05205fb7f6",
+            "extract_dir": "jbr_jcef-25.0.5.1-windows-aarch64-b635.102"
         }
     },
     "env_set": {
@@ -27,18 +27,17 @@
             "# `$Script:expected_ver` is current version for fallback",
             "$tags += 'jbr-release-' + ($Script:expected_ver -replace '-', '')",
             "$pattern = 'jbr-release-25\\.(?<Version>[\\d.]+)b(?<BuildNum>[\\d]+)\\.(?<Patch>\\d+)'",
-            "$matches = foreach ($t in $tags) { if ($t -match $pattern) {",
+            "# Build a sort key for each tag: all version parts (padded to 8 parts), then build number, then patch,",
+            "# each zero-padded to 8 digits, so a plain string sort gives the correct order",
+            "$candidates = foreach ($t in $tags) { if ($t -match $pattern) {",
+            "    $parts = @($Matches.Version -split '\\.' | ForEach-Object { [int]$_ }) + @(0) * 8",
             "    [PSCustomObject]@{",
             "      Tag = $t",
-            "      VersionParts = ($Matches.Version -split '\\.') | ForEach-Object { [int]$_ }",
-            "      BuildNum = [int]$Matches.BuildNum",
-            "      Patch = [int]$Matches.Patch",
+            "      Key = (@($parts[0..7]) + [int]$Matches.BuildNum + [int]$Matches.Patch | ForEach-Object { '{0:D8}' -f $_ }) -join '.'",
             "    }",
             "  } }",
-            "$latest = $matches | Sort-Object @{Expression={$_.VersionParts[0]}},",
-            "                                 @{Expression={$_.VersionParts[1]}},",
-            "                                 @{Expression={$_.BuildNum}},",
-            "                                 @{Expression={$_.Patch}} | Select-Object -Last 1",
+            "# Compare every version part (e.g. 0.5.1 > 0.5.0.3) before the build number, not just the first two",
+            "$latest = $candidates | Sort-Object Key | Select-Object -Last 1",
             "Write-Output $latest.Tag"
         ],
         "regex": "jbr-release-25\\.(?<Version>[\\d.]+)(?<Build>[\\w]+)\\.(?<Patch>[\\d]+)",
