@@ -1,19 +1,19 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java 17 implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "17.0.21.0.3-5",
+    "version": "17.0.21.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3%2B5/bellsoft-jdk17.0.21.0.3%2B5-windows-amd64-lite.zip",
-            "hash": "sha1:3f0bfa2ec4c595e2635ac40f15b84152e1edebcd"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1%2B5/bellsoft-jdk17.0.21.1%2B5-windows-amd64-lite.zip",
+            "hash": "sha1:209e9b7a224ea7720bb3cfee3a63a199ed0d39a1"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3%2B5/bellsoft-jdk17.0.21.0.3%2B5-windows-i586-lite.zip",
-            "hash": "sha1:08182eb305568b28598b599002e9bd3e408e4013"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1%2B5/bellsoft-jdk17.0.21.1%2B5-windows-i586-lite.zip",
+            "hash": "sha1:278ddc4f8596187f734e0f387e8b3c9a330ce69e"
         }
     },
-    "extract_dir": "jdk-17.0.21.0.3-lite",
+    "extract_dir": "jdk-17.0.21.1-lite",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"

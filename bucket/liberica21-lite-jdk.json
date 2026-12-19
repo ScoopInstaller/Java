@@ -1,23 +1,23 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "21.0.13.0.3-5",
+    "version": "21.0.13.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-amd64-lite.zip",
-            "hash": "sha1:22503d3db186f83731a65d23971adbfb92245eb5"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-amd64-lite.zip",
+            "hash": "sha1:79b245e639cba2fbd946750c7e6321d9d5d5bc31"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-i586-lite.zip",
-            "hash": "sha1:71437b7b26a68fa3bc933dd3e4f7be461af4979c"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-i586-lite.zip",
+            "hash": "sha1:52636a83c342ca33896c9c2557b5637712bb249a"
         },
         "arm64": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-aarch64-lite.zip",
-            "hash": "sha1:131999fc1e46b0f7b0949e6622427f856c102f9a"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-aarch64-lite.zip",
+            "hash": "sha1:29c9e2a207af0c0fc06500434dc6721542705191"
         }
     },
-    "extract_dir": "jdk-21.0.13.0.3-lite",
+    "extract_dir": "jdk-21.0.13.1-lite",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"

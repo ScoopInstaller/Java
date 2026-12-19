@@ -1,19 +1,19 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java 8 implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "8u513-9",
+    "version": "8u514-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jre8u513%2B9-windows-amd64.zip",
-            "hash": "sha1:e93232a59e5c17d5d5d04d9142fe2fce9178ca03"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/8u514%2B5/bellsoft-jre8u514%2B5-windows-amd64.zip",
+            "hash": "sha1:43989a65b391134795d0aa9420a949398c3683f0"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jre8u513%2B9-windows-i586.zip",
-            "hash": "sha1:46867bc050a73dd4107d1e0d2633f882b234dd2b"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/8u514%2B5/bellsoft-jre8u514%2B5-windows-i586.zip",
+            "hash": "sha1:66d668ccea5da287060ae52be443a855f24b30b5"
         }
     },
-    "extract_dir": "jre8u513",
+    "extract_dir": "jre8u514",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"

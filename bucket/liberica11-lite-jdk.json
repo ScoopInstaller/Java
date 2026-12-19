@@ -1,19 +1,19 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java 11 implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "11.0.33.0.3-7",
+    "version": "11.0.33.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.0.3%2B7/bellsoft-jdk11.0.33.0.3%2B7-windows-amd64-lite.zip",
-            "hash": "sha1:acf56884b8df9235097e9e0c07ea30cab109955a"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.1%2B5/bellsoft-jdk11.0.33.1%2B5-windows-amd64-lite.zip",
+            "hash": "sha1:a1f784e90dde9d26947cb924b63c600685a491d1"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.0.3%2B7/bellsoft-jdk11.0.33.0.3%2B7-windows-i586-lite.zip",
-            "hash": "sha1:4fbaff68825df3b1e838919712c7bab0cbdd07ef"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.1%2B5/bellsoft-jdk11.0.33.1%2B5-windows-i586-lite.zip",
+            "hash": "sha1:25454d6d19241a3202782c5fda6a93927a54b85f"
         }
     },
-    "extract_dir": "jdk-11.0.33.0.3-lite",
+    "extract_dir": "jdk-11.0.33.1-lite",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"
