@@ -1,23 +1,23 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "21.0.13.0.3-5",
+    "version": "21.0.13.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-amd64-full.zip",
-            "hash": "sha1:17047626c28b30aa4042e555f370703969a627ce"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-amd64-full.zip",
+            "hash": "sha1:3bc4b724410f0e49dc0f70fe7734e510922f018c"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-i586-full.zip",
-            "hash": "sha1:4fa2962c28392ff2e4aadca818114018e5be2197"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-i586-full.zip",
+            "hash": "sha1:261942fd67cb78f8672afab48fe8de5e853b595b"
         },
         "arm64": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3%2B5/bellsoft-jdk21.0.13.0.3%2B5-windows-aarch64-full.zip",
-            "hash": "sha1:e15124af479e41b4cbe4e9b1a5856800e1aa80fd"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1%2B5/bellsoft-jdk21.0.13.1%2B5-windows-aarch64-full.zip",
+            "hash": "sha1:e7a7dab99b51394a87403c1774ff5e586d0fe45f"
         }
     },
-    "extract_dir": "jdk-21.0.13.0.3-full",
+    "extract_dir": "jdk-21.0.13.1-full",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"
@@ -26,7 +26,8 @@
         "url": "https://api.bell-sw.com/v1/liberica/releases?version-feature=21&bundle-type=jdk-full&version-modifier=latest&release-type=all&os=windows&arch=x86&installation-type=archive&package-type=zip&output=json&fields=version",
         "jsonpath": "$[*].version",
         "regex": "(?<major>[\\d.]+)(?:\\+)(?<build>[\\d]+)",
-        "replace": "${major}-${build}"
+        "replace": "${major}-${build}",
+        "reverse": true
     },
     "autoupdate": {
         "architecture": {

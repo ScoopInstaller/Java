@@ -1,19 +1,19 @@
 {
     "description": "BellSoft Liberica is a 100% open-source Java 17 implementation",
     "homepage": "https://bell-sw.com/java",
-    "version": "17.0.21.0.3-5",
+    "version": "17.0.21.1-5",
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3%2B5/bellsoft-jre17.0.21.0.3%2B5-windows-amd64-full.zip",
-            "hash": "sha1:ea7270e21668a9e9e16c45255566815846d9fd8b"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1%2B5/bellsoft-jre17.0.21.1%2B5-windows-amd64-full.zip",
+            "hash": "sha1:5dbc49c0a06e9c3615a65b5635d9c202e2aa66e6"
         },
         "32bit": {
-            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3%2B5/bellsoft-jre17.0.21.0.3%2B5-windows-i586-full.zip",
-            "hash": "sha1:ed49e39170f94d52c00e85b1b788b3988fa34c24"
+            "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1%2B5/bellsoft-jre17.0.21.1%2B5-windows-i586-full.zip",
+            "hash": "sha1:8a0498e71e4cd8134f75a0aa0c37791685a861b1"
         }
     },
-    "extract_dir": "jre-17.0.21.0.3-full",
+    "extract_dir": "jre-17.0.21.1-full",
     "env_add_path": "bin",
     "env_set": {
         "JAVA_HOME": "$dir"
@@ -22,7 +22,8 @@
         "url": "https://api.bell-sw.com/v1/liberica/releases?version-feature=17&bundle-type=jre-full&version-modifier=latest&release-type=all&os=windows&arch=x86&installation-type=archive&package-type=zip&output=json&fields=version",
         "jsonpath": "$[*].version",
         "regex": "(?<major>[\\d.]+)(?:\\+)(?<build>[\\d]+)",
-        "replace": "${major}-${build}"
+        "replace": "${major}-${build}",
+        "reverse": true
     },
     "autoupdate": {
         "architecture": {
